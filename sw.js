@@ -12,5 +12,5 @@ self.addEventListener('fetch', event => {
 });
 
 importScripts('https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js','https://www.gstatic.com/firebasejs/10.12.5/firebase-messaging-compat.js');
-firebase.initializeApp({apiKey:"AIzaSyAmW59DTkPCXVHnmIQA6_vU8gh-mVn-HTs",projectId:"ppcgj-a1828",messagingSenderId:"649640772254",appId:"1:649640772254:web:49A7A94B9dc2C8B487318F"});
+firebase.initializeApp({apiKey:"AIzaSyAmW59DTkPCXVHnmIQA6_vU8gh-mVn-HTs",projectId:"ppcgj-a1828",messagingSenderId:"649640772254",appId:"1:649640772254:web:49a7a94b9dc2c8b487318f"});
 firebase.messaging();
